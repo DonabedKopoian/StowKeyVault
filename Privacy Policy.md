@@ -1,6 +1,6 @@
 # StowKey Vault Privacy Policy
 
-Version 1.1. Effective: _date of the first store release_.
+Version 1.1. Effective: 12/29/2026.
 
 StowKey Vault ("the App") is made by Donabed C. Kopoian ("we"). This policy says what the App does with your information on Windows, Android, iPhone, iPad and Mac.
 
